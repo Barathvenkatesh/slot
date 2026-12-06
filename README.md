@@ -137,6 +137,6 @@ Execute the program using runserver command.
 
 
 ## OUTPUT
-Screenshot 2026-12-06 142655
+C:\Users\acer\Pictures\Screenshots\Screenshot 2026-12-06 142655.png
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
