@@ -1,4 +1,5 @@
 
+
 # Ex02 Time Table
 ## Date:30-11-2026
 
@@ -137,6 +138,10 @@ Execute the program using runserver command.
 
 
 ## OUTPUT
+
+<img width="1028" height="751" alt="Screenshot 2026-12-06 172108" src="https://github.com/user-attachments/assets/7be72f47-387b-4eed-87a1-dfcf563ece62" />
+
+
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
